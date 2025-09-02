@@ -7,7 +7,7 @@ services:
       - 8888:80
     volumes:
       - type: bind
-        source: "./apache/000-default.conf"
+        source: "./php-apache/000-default.conf"
         target: "/etc/apache2/sites-enabled/000-default.conf"
       - type: bind
         source: "./php-apache/app"
